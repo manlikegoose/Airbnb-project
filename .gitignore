@@ -1,1 +1,11 @@
-*csv
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+.ipynb_checkpoints/
+*.db
+airbnb_clean_checkpoint.csv
+airbnb_analysis.db
+airbnb_clean_checkpoint.csv
+.ipynb_checkpoints/
